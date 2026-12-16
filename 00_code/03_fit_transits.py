@@ -2,7 +2,7 @@
 """Fit L 98-59 transit photometry and export joint timing/TDV constraints.
 
 Input: detrended sector_*.npz files (time in BTJD, flux, flux_err, clean, sector).
-The model follows fit_transits(1).ipynb: circular BATMAN shapes, quadratic
+The model follows fit_transits.ipynb: circular BATMAN shapes, quadratic
 limb darkening, a Gaussian prior on ln(rho_star [kg/m^3]), per-transit linear
 baselines, numerical marginalization over individual transit times, and a
 linear impact-parameter trend for d. No GP covariance is included here.

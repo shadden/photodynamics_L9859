@@ -16,9 +16,9 @@ from astropy.timeseries import BoxLeastSquares
 
 # Taken from Cadieux+2025
 ephemerides = {
-    "b": dict(P=2.2531140, t0=1366.1706, duration=1.01 / 60),
-    "c": dict(P=3.6906764, t0=1367.2730, duration=1.28 / 60),
-    "d": dict(P=7.4507290, t0=1362.7400, duration=0.84 / 60),
+    "b": dict(P=2.2531140, t0=1366.1706, duration=1.01 / 24),
+    "c": dict(P=3.6906764, t0=1367.2730, duration=1.28 / 24),
+    "d": dict(P=7.4507290, t0=1362.7400, duration=0.84 / 24),
 }
 
 
